@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Salone Stories — Suggest a Destination</title>
+  <meta name="description" content="Suggest a Sierra Leone destination or missing context for Salone Stories. Demo contact form with clear privacy and official source guidance.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 260 64'%3E%3Ccircle cx='32' cy='32' r='29' fill='%230E3B2E' stroke='%23C9A227' stroke-width='2'/%3E%3Ccircle cx='32' cy='25' r='8' fill='%23C9A227'/%3E%3Cpath d='M32 38 C32 29, 34 22, 37 18' stroke='%23C9A227' stroke-width='2.2' fill='none' stroke-linecap='round'/%3E%3Cpath d='M37 18 C32 14, 26 15, 22 18 M37 18 C42 14, 46 16, 48 20 M37 18 C34 11, 29 10, 26 12 M37 18 C41 11, 45 12, 47 15' stroke='%23C9A227' stroke-width='1.8' fill='none' stroke-linecap='round'/%3E%3Cpath d='M12 41 Q22 35 32 41 T52 41' stroke='%23C9A227' stroke-width='2.2' fill='none' stroke-linecap='round'/%3E%3Cpath d='M15 48 Q24 43 32 48 T49 48' stroke='%23C9A227' stroke-width='1.8' fill='none' stroke-linecap='round' opacity='0.85'/%3E%3Ctext x='74' y='34' font-family='Georgia, serif' font-size='24' font-weight='700' fill='%230E3B2E'%3ESalone%3C/text%3E%3Ctext x='156' y='34' font-family='Georgia, serif' font-size='24' font-weight='400' fill='%230E3B2E'%3EStories%3C/text%3E%3Cline x1='74' y1='42' x2='128' y2='42' stroke='%23C9A227' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/shared.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Salone Stories Home">
+        <img src="assets/logo.svg" alt="Salone Stories" class="brand-logo" width="170" height="42">
+      </a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="explore.html">Explore</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <figure class="hero-media">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/00/Cotton_Tree_(Sierra_Leone).jpg" alt="The historic Cotton Tree landmark at the heart of Freetown, Sierra Leone" width="1600" height="1200" loading="eager" fetchpriority="high">
+      </figure>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="breadcrumb">HOME / CONTACT</p>
+        <h1>Have a place to share?</h1>
+        <p class="hero-sub">Offer a clear route to suggest a destination or missing information.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <aside class="contact-guidance" aria-label="Contact guidance">
+          <figure class="guidance-photo">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/This_is_a_unique_picture_of_busy_market_in_Freetown_Sierra_Leone.jpg" alt="Bustling local market street scene in Freetown, Sierra Leone" width="1024" height="683" loading="lazy">
+          </figure>
+
+          <div class="guidance-box">
+            <h2>Contact Guidance</h2>
+            <p>What to share when suggesting an addition or correction:</p>
+            <ul>
+              <li>Destination name</li>
+              <li>Why it matters</li>
+              <li>Source link</li>
+            </ul>
+          </div>
+
+          <div class="guidance-box">
+            <h2>How to Share</h2>
+            <p><strong>Privacy note:</strong> No data is sent. This is a static student prototype built with HTML and CSS only, so nothing entered into the form leaves your browser or is stored anywhere.</p>
+          </div>
+
+          <div class="guidance-box">
+            <h2>What to Check</h2>
+            <p>For official, current destination information, always visit the Ministry of Tourism and Cultural Affairs at <a href="https://tourism.gov.sl/" target="_blank" rel="noopener">tourism.gov.sl &#8599;</a>.</p>
+          </div>
+        </aside>
+
+        <div class="contact-form-panel">
+          <h2>Suggest a destination</h2>
+          <p class="form-intro">Visual demonstration form — no action is connected.</p>
+
+          <form class="demo-form" action="#demo-confirmation">
+            <div class="form-group">
+              <label for="your-name">Your Name <span aria-hidden="true">*</span></label>
+              <input type="text" id="your-name" name="name" required placeholder="e.g., Kadiatu Kamara">
+            </div>
+
+            <div class="form-group">
+              <label for="your-email">Email <span aria-hidden="true">*</span></label>
+              <input type="email" id="your-email" name="email" required placeholder="you@example.com">
+            </div>
+
+            <div class="form-group">
+              <label for="destination-name">Destination to Suggest</label>
+              <input type="text" id="destination-name" name="destination" placeholder="e.g., Outamba-Kilimi National Park">
+            </div>
+
+            <div class="form-group">
+              <label for="your-suggestion">Your Suggestion</label>
+              <textarea id="your-suggestion" name="suggestion" rows="5" placeholder="Share why this place matters and an official source link where visitors can verify details..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Submit Suggestion</button>
+          </form>
+
+          <div id="demo-confirmation" class="demo-confirmation" role="status">
+            <p><strong>Thank you — this is a demo form.</strong> No data is sent or stored, because this site uses HTML and CSS only with no backend or JavaScript.</p>
+            <p>For current official information, please visit <a href="https://tourism.gov.sl/" target="_blank" rel="noopener">tourism.gov.sl</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="footer-logo-link" aria-label="Salone Stories Home">
+          <img src="assets/logo.svg" alt="Salone Stories" class="footer-logo" width="180" height="44">
+        </a>
+        <p>Discover Sierra Leone, One Story at a Time.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="explore.html">Explore</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-disclaimer">
+        <h3>Disclaimer</h3>
+        <p>Student concept prototype for discovery and orientation only. No booking, payment, or safety guarantee is provided. Always verify current details with <a href="https://tourism.gov.sl/" target="_blank" rel="noopener">tourism.gov.sl</a>.</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 Salone Stories | Student Concept | Images: Unsplash / Pexels / Wikimedia Commons</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
